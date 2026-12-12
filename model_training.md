@@ -85,21 +85,6 @@ The checkpoint contains:
 
 This allows the trained model to be shared and supports resuming training.
 
-## Repository Contents
-
-```text
-fashion-mnist-ddpm/
-│
-├── notebooks/
-│   └── ddpm_training.ipynb
-│
-├── checkpoints/
-│   └── fashion_mnist_ddpm_unet.pt
-│
-├── README.md
-└── requirements.txt
-```
-
 ## Reproducibility
 
 The notebook contains the implementation and training procedure. The random seed, package versions, GPU configuration, and training settings should be documented to support reproducibility.
