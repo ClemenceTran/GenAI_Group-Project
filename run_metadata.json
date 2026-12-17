@@ -27,7 +27,7 @@
   "matplotlib": "3.10.0",
   "cuda": "13.0",
   "dtype": "torch.float32",
-  "cudnn_deterministic": false,
+  "cudnn_deterministic": true,
   "cudnn_benchmark": false,
   "theory_mean_abs_error": 0.00630070548504591,
   "theory_std_abs_error": 0.00032591819763183594,
