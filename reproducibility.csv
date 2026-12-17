@@ -1,0 +1,8 @@
+configuration,same_seed,exact_float_equal,max_abs_difference,exact_8bit_equal,different_seed_changes_output,checkpoint_blob_sha,sampler_blob_sha,device
+DDPM-1000,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-250,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-100,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-50,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-20,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-10,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
+DDIM-5,123,True,0.0,True,True,ecc0574c7dba8fad05ab5ec1c25f8e99caf62553,cf1ccd883d2e98a11bed0afca148e41a96457bb7,Tesla T4
